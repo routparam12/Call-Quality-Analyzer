@@ -1,0 +1,6 @@
+{
+  "name": "KoralQA",
+  "description": "Agentic bulk audio call quality analyzer with specialized multi-subagent orchestration, dual CSA and customer reviews, automated priority flagging, and executive performance summaries.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
